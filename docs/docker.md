@@ -71,11 +71,11 @@ Credentials are in the `.env` file. Use `db` as the server/host (choose PostgreS
 
 The full test suite can be run using the following command:
 
-    docker compose run test
+    docker compose run --rm test
 
 To run a specific test, you can override the command being passed:
 
-    docker compose run test rails test test/models/event_test.rb
+    docker compose run --rm test rails test test/models/event_test.rb
 
 ### Solr
 

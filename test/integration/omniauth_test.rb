@@ -479,9 +479,11 @@ class OmniauthTest < ActionDispatch::IntegrationTest
 
     original_before_request_phase = OmniAuth.config.before_request_phase
     original_test_mode = OmniAuth.config.test_mode
+    original_allowed_hosts = OmniAuth.config.allowed_hosts
 
     OmniAuth.config.before_request_phase = before_request_phase
     OmniAuth.config.test_mode = false
+    OmniAuth.config.allowed_hosts = ['space2.mytess.training']
 
     with_host('space2.mytess.training') do
       post '/users/auth/oidc'
@@ -494,6 +496,7 @@ class OmniauthTest < ActionDispatch::IntegrationTest
   ensure
     OmniAuth.config.before_request_phase = original_before_request_phase
     OmniAuth.config.test_mode = original_test_mode
+    OmniAuth.config.allowed_hosts = original_allowed_hosts
   end
 
 end
