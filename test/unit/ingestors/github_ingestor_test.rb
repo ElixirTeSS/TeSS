@@ -241,6 +241,7 @@ class GithubIngestorTest < ActiveSupport::TestCase # rubocop:disable Metrics/Cla
   end
 
   test 'should set cache and test cache and material before ttl' do
+    travel_to Time.now # freeze the clock so TTLs are exact; `travel` below simulates time passing
     cache = 'github_ingestor_api.github.com_repos_hsf-training_cpluspluscourse'
     Rails.cache.delete(cache)
     @ingestor_decorated.read('https://github.com/hsf-training/cpluspluscourse')
@@ -261,7 +262,7 @@ class GithubIngestorTest < ActiveSupport::TestCase # rubocop:disable Metrics/Cla
     # Assert it is really 3 sec
     expires_at3 = Rails.cache.send(:read_entry, cache)&.expires_at
     assert_equal (expires_at3 - Time.now.to_f).round, 3
-    sleep(1)
+    travel 1.second
     # Assert ttl is now 2 sec
     expires_at2 = Rails.cache.send(:read_entry, cache)&.expires_at
     assert_equal (expires_at2 - Time.now.to_f).round, 2
@@ -281,6 +282,7 @@ class GithubIngestorTest < ActiveSupport::TestCase # rubocop:disable Metrics/Cla
   end
 
   test 'should set cache then test cache and material after ttl' do
+    travel_to Time.now # freeze the clock so TTLs are exact; `travel` below simulates time passing
     cache = 'github_ingestor_api.github.com_repos_hsf-training_cpluspluscourse'
     Rails.cache.delete(cache)
     @ingestor_decorated.read('https://github.com/hsf-training/cpluspluscourse')
@@ -296,7 +298,7 @@ class GithubIngestorTest < ActiveSupport::TestCase # rubocop:disable Metrics/Cla
     expires_at2 = Rails.cache.send(:read_entry, cache)&.expires_at
     assert_equal (expires_at2 - Time.now.to_f).round, 2
     # After 2 seconds, if the content changes, the cache expires and we fetch the newest content
-    sleep(2)
+    travel 2.seconds
     # We do not have cache anymore
     assert_nil Rails.cache.read(cache)
     # But the material is still here with the manual modification
