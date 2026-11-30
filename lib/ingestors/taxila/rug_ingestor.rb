@@ -1,4 +1,4 @@
-require 'csv'
+require 'json'
 require 'nokogiri'
 
 module Ingestors
@@ -25,26 +25,29 @@ module Ingestors
 
       private
 
+      # The calendar page no longer renders schema.org/Event markup server-side.
+      # Instead, all events are embedded as JSON in <template id="filter-page-data">,
+      # which client-side JS renders.
       def process_rug(url)
-        unless Rails.env.test? and File.exist?('test/vcr_cassettes/ingestors/rug.yml')
-          sleep(1)
-        end
-        event_page = Nokogiri::HTML5.parse(open_url(url.to_s, raise: true)).css("div[itemtype='https://schema.org/Event']")
-        event_page.each do |event_data|
+        page = Nokogiri::HTML5.parse(open_url(url.to_s, raise: true))
+        template = page.at_css('template#filter-page-data')
+        raise 'Could not find filter-page-data on the calendar page' if template.nil?
+
+        JSON.parse(template.inner_html)['filterPageData'].each do |event_data|
           event = OpenStruct.new
+          facets = event_data['facets'] || {}
 
-          event.url = event_data.css("meta[itemprop='url']")[0].get_attribute('content')
-          event.venue = event_data.css("meta[itemprop='location']")[0].get_attribute('content')
-          event.title = event_data.css("meta[itemprop='name']")[0].get_attribute('content')
-          event.start = Time.zone.parse(event_data.css("meta[itemprop='startDate']")[0].get_attribute('content').split('+').first)
-          event.end = Time.zone.parse(event_data.css("meta[itemprop='endDate']")[0].get_attribute('content').split('+').first)
+          event.url = URI.join(url.to_s, event_data['link'].to_s.strip).to_s
+          event.title = html_to_text(event_data['title']).squish
+          event.venue = html_to_text(event_data['location']).squish
+          event.online = true if event.venue.match?(/\bonline\b/i)
+          event.description = html_to_text(event_data['text']).strip
 
-          event_page2 = Nokogiri::HTML5.parse(open_url(event.url.to_s, raise: true)).css("div[itemtype='https://schema.org/Event']")[0]
-          unless Rails.env.test? and File.exist?('test/vcr_cassettes/ingestors/rug.yml')
-            sleep(1)
-          end
-
-          event.description = event_page2.css("div[class='rug-theme--content rug-mb']")[0].css('p')[0].text
+          event.start = parse_rug_date(facets.dig('eventDate', 'value'))
+          event.end = parse_rug_date(facets.dig('eventEnd', 'value'))
+          # Without an explicit end, use the start date (default times are applied on save),
+          # or one hour after the start if a start time is given.
+          event.end ||= event.start.hour.zero? ? event.start : event.start + 1.hour
 
           event.source = 'RUG'
           event.timezone = 'Amsterdam'
@@ -54,6 +57,18 @@ module Ingestors
         rescue Exception => e
           @messages << "Extract event fields failed with: #{e.message}"
         end
+      end
+
+      # JSON string values may still contain HTML entities (e.g. '&amp;', '&nbsp;')
+      def html_to_text(value)
+        Nokogiri::HTML5.fragment(value.to_s).text.gsub("\u00A0", ' ')
+      end
+
+      # Dates are formatted as 'dd-mm-yyyy' or 'dd-mm-yyyy HH:MM' (local Amsterdam time)
+      def parse_rug_date(value)
+        return nil if value.blank?
+
+        Time.zone.parse(value)
       end
     end
   end
