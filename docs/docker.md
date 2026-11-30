@@ -77,6 +77,12 @@ To run a specific test, you can override the command being passed:
 
     docker compose run test rails test test/models/event_test.rb
 
+Runs of 50+ tests can be split across parallel worker processes (up to N – depends on your machine – one database and Redis DB each).
+Set `PARALLEL_WORKERS` to change this (`PARALLEL_WORKERS=1` runs serially) and `RAILS_LOG_LEVEL=debug`
+to get full logs in `log/test.log`:
+
+    docker compose run -e PARALLEL_WORKERS=1 -e RAILS_LOG_LEVEL=debug test rails test
+
 ### Solr
 
 To force Solr to reindex all documents, you can run the following command:

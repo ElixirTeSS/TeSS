@@ -380,6 +380,9 @@ class ScraperTest < ActiveSupport::TestCase
 
   def load_scraper_config(config_file)
     test_config_file = File.join(Rails.root, 'test', 'config', config_file)
-    YAML.safe_load(File.read(test_config_file)).deep_symbolize_keys!
+    config = YAML.safe_load(File.read(test_config_file)).deep_symbolize_keys!
+    # Separate log file per parallel test worker
+    config[:logfile] = config[:logfile].sub(/\.log\z/, "#{ENV['TEST_ENV_NUMBER']}.log") if config[:logfile]
+    config
   end
 end

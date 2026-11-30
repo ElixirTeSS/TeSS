@@ -15,6 +15,8 @@ SimpleCov.start do
   add_filter 'spec'
   add_filter 'vendor'
 end
+# Coverage is merged from the parallel test workers; drop previous runs' results so only this run is reported.
+FileUtils.rm_f(SimpleCov::ResultMerger.resultset_path)
 
 ENV['RAILS_ENV'] ||= 'test'
 require File.expand_path('../config/environment', __dir__)
@@ -43,6 +45,45 @@ Sidekiq.testing!(:fake)
 
 class ActiveSupport::TestCase
   include SchemaHelper
+
+  # Each worker process gets its own database (created by Rails), Redis database and
+  # TEST_ENV_NUMBER, used to keep files written by tests (e.g. scraper logs) per worker.
+  # Workers are capped at 4: each needs ~500-800MB and, benchmarked in Docker on a 10-CPU machine,
+  # 3-5 workers were fastest while more got slower (contention) or OOM-killed in an 8GB Docker VM.
+  # Override the number of workers with PARALLEL_WORKERS (PARALLEL_WORKERS=1 runs serially).
+  parallelize(workers: [Etc.nprocessors, 4].min)
+
+  # The first lookup of the layout's assets takes seconds (Sprockets checks every dependency);
+  # doing it once before forking lets all workers inherit the memoized result.
+  parallelize_before_fork do
+    helpers = ApplicationController.helpers
+    helpers.stylesheet_link_tag("themes/#{TeSS::Config.site['default_theme'] || 'default'}", integrity: true)
+    helpers.javascript_include_tag('application', integrity: true)
+  end
+
+  parallelize_setup do |worker|
+    ENV['TEST_ENV_NUMBER'] = worker.to_s
+    ENV['REDIS_TEST_URL'] = parallel_redis_url(worker)
+    Sidekiq.default_configuration.redis = { url: TeSS::Config.redis_url }
+    SimpleCov.command_name "#{SimpleCov.command_name}-#{worker}"
+  end
+
+  # Rails also runs this in the parent process (worker is nil), where SimpleCov must keep
+  # running so that it merges the workers' results and writes the report at exit.
+  parallelize_teardown do |worker|
+    SimpleCov.result if worker
+  end
+
+  # Redis DB 0 is used by serial test runs and DB 1 by development (see env.sample),
+  # so worker databases start at DB 2.
+  def self.parallel_redis_url(worker)
+    uri = URI.parse(TeSS::Config.redis_url)
+    db = worker + 2
+    raise 'Redis only has 16 databases, run with PARALLEL_WORKERS=14 or fewer' if db > 15
+
+    uri.path = "/#{db}"
+    uri.to_s
+  end
 
   setup do
     redis = Redis.new(url: TeSS::Config.redis_url)
