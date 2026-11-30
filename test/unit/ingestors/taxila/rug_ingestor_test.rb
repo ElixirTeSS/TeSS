@@ -21,12 +21,12 @@ class RugIngestorTest < ActiveSupport::TestCase
 
     ingestor = Ingestors::Taxila::RugIngestor.new
     # check event doesn't exist
-    new_title = "Brainstorm: The Human Brain & Research in Groningen"
-    new_url = 'https://www.rug.nl/about-ug/latest-news/events/calendar/2025/brainstorm-the-human-brain-research-in-groningen'
+    new_title = 'Mingle & Jingle: Alumni Christmas Drink Hong Kong'
+    new_url = 'https://www.rug.nl/alumni/news-events/events/2026/2026-12-17hongkong'
     refute Event.where(title: new_title, url: new_url).any?
 
     # Scrape the initial events
-    assert_difference 'Event.count', 47 do
+    assert_difference 'Event.count', 111 do
       freeze_time(2016) do
         VCR.use_cassette("ingestors/rug") do
           ingestor.read(source.url)
@@ -50,9 +50,9 @@ class RugIngestorTest < ActiveSupport::TestCase
         end
       end
 
-      assert_equal 47, ingestor.events.count
+      assert_equal 112, ingestor.events.count
       assert_equal 0, ingestor.stats[:events][:added]
-      assert_equal 47, ingestor.stats[:events][:updated]
+      assert_equal 112, ingestor.stats[:events][:updated]
       assert_equal 0, ingestor.stats[:events][:rejected]
 
       # Get last updated event
@@ -65,9 +65,18 @@ class RugIngestorTest < ActiveSupport::TestCase
       # check other fields
       assert_equal 'RUG', event.source
       assert_equal 'Amsterdam', event.timezone
-      assert_equal Time.zone.parse('Sat, 15 Feb 2025 09:00:00.000000000 UTC +00:00'), event.start
-      assert_equal Time.zone.parse('Sun, 04 jan 2026 17:00:00.000000000 UTC +00:00'), event.end
-      assert_equal 'University museum, Oude Kijk in Het Jatstraat 7A, 9712 EA Groningen', event.venue
+      assert_equal Time.zone.parse('Thu, 17 Dec 2026 18:30:00.000000000 UTC +00:00'), event.start
+      assert_equal Time.zone.parse('Thu, 17 Dec 2026 19:30:00.000000000 UTC +00:00'), event.end
+      assert_equal 'Belly and the Beer (G/F, 21 Elgin Street, Soho, Central, Hong Kong)', event.venue
+      assert event.description.start_with?('For all alumni in Hong Kong:')
+
+      # Date-only online event with an end date
+      webclass = Event.where(url: 'https://www.rug.nl/ucg/events/events-2026/webclass-autumn-2026').last
+      assert webclass
+      assert_equal 'Webclass', webclass.title
+      assert webclass.online?
+      assert_equal Time.zone.parse('Mon, 09 Nov 2026 09:00:00.000000000 UTC +00:00'), webclass.start
+      assert_equal Time.zone.parse('Sun, 06 Dec 2026 17:00:00.000000000 UTC +00:00'), webclass.end
     end
   end
 end
