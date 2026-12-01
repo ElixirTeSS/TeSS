@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org', cooldown: 14
 
-gem 'rails', '8.1.3.1'
+gem 'rails', '8.1.4.1'
 
 gem 'active_model_serializers'
 gem 'activerecord-session_store'
@@ -17,6 +17,7 @@ gem 'country_select'
 gem 'devise'
 gem 'devise_invitable'
 gem 'eventbrite_sdk'
+gem 'ffi-icu', '~> 0.7' # Fix for when 32 and 64 bit libs are present
 gem 'font-awesome-sass', '~> 4.7.0' # Prefer V4 icon styles
 gem 'friendly_id'
 gem 'geocoder'

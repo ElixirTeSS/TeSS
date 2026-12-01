@@ -45,8 +45,12 @@ en:
     material_policy:
     event_policy:
   private_space:
-    no_authorized: You are not authorized to access this page.
-    needs_sign_in: You need to sign in to the main application to access this page.
+    not_authorized: >
+      You are not authorized to access this page.
+      <br><a href="%{link}">Return to the main application</a>
+    needs_sign_in: >
+      You need to sign in to the main application to access this page.
+      <br><a href="%{link}">Sign in to the main application</a>
     needs_groups_in_form: If the space is private, you must add required groups.
   group:
     show:
@@ -587,6 +591,7 @@ en:
     local_content_banner:
       title: Connecting from %{country_name}?
       body: Visit the %{community_name} portal to browse local training.
+    upcoming_events: 'Upcoming events'
   privacy:
     description: "The %{site_name} Training Registry is a centralised, digital platform that serves as a single access point for training resources and opportunities, tailored to the needs of the Research Infrastructure workforce. <br/><br/>This privacy notice describes how we, the EGI Foundation (hereafter referred to as \"we\" or \"Data Controller\"), collect and process data by which you can be personally identified (\"Personal Data\") when you use the service."
     registration: "The following categories of personal data may be processed by the EGI Foundation as part of providing the aforementioned service:</br>
@@ -719,13 +724,39 @@ en:
       title: 'Add a title for your training event.'
       url: 'Location where the event and its details are advertised on the internet.'
       providers: The organisation providing the event metadata.
+    no_timezone_provided_gmt_assumed: >
+      (no timezone provided, GMT assumed.)
     prompts:
       language: 'Select a language...'
     long: 'Long events'
+    date: 'Date'
+    labels:
+      start: 'Start (in specified time zone)'
+      end: 'End (in specified time zone)'
+    view_event: 'View event'
     pick_date: 'Pick a range of dates for a better collection of events.'
     show_past_events:
       one: Show %{count} past event
       other: Show %{count} past events
+    info_button_header: 'What are events in %{site}?'
+    info_button_body_html: >-
+      <p>An event in %{site} is a link to a single training event sourced by a
+      provider along with description and other meta information (e.g. date, location, audience,
+      ontological categorization, keywords, etc.).</p>
+      <p>Training events can be added manually or automatically harvested from a provider's website.</p>
+      <p>If your website contains training events that you wish to include in %{site},
+      <a href="%{url}">see here for details on automatic registration</a></p>
+    breadcrumb_index: Events
+    timezone_controls:
+      all_events_in_local_html: >
+        Note: all times are shown in <b>the timezone in which each event occurs</b>.
+      all_events_in_timezone_html: >
+        Note: all times are shown in the <b>%{timezone}</b> timezone.
+      controls_show: 'Change...'
+      controls_legend: 'When displaying times, use:'
+      local_time_select: 'the timezone in which the event occurs'
+      timezone_select_html: '<b>%{timezone}</b> timezone (detected from your browser)'
+      close: 'Close'
   materials:
     hints:
       authors: >
