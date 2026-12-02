@@ -121,7 +121,7 @@ class EpicTutorialsIngestorTest < ActiveSupport::TestCase
         @ingestor.read('https://raw.githubusercontent.com/eic/tutorials/main/tutorials.md')
       end
 
-      mock_logger.verify
+      assert_mock mock_logger
     end
   end
 
