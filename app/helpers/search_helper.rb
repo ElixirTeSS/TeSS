@@ -72,13 +72,21 @@ module SearchHelper
     parameters.delete('page') #remove the page option if it exists
     html_options.reverse_merge!(title: value.to_s)
 
-    link_to parameters, html_options do
+    link = url_for(parameters)
+
+    content = -> do
       if block_given?
         block.call
       else
         content_tag(:span, facet_title(name, value, html_options), class: 'facet-label') +
           content_tag(:i, '', class: 'remove-facet-icon glyphicon glyphicon-remove')
       end
+    end
+
+    if TeSS::Config.obfuscate_filters
+      content_tag('span', html_options.merge('data-filter-link': Base64.urlsafe_encode64(link, padding: false)), &content)
+    else
+      link_to(link, html_options, &content)
     end
   end
 

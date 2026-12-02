@@ -1860,4 +1860,22 @@ class MaterialsControllerTest < ActionController::TestCase
       end
     end
   end
+
+  test 'remove filter links can be obfuscated' do
+    Material.stub(:search_and_filter, MockSearch.new(Material.all)) do
+      with_settings(solr_enabled: true, obfuscate_filters: false) do
+        get :index, params: { target_audience: 'Fish', operations: 'Data handling' }
+
+        assert_select '.active-filters a.filter-button[href=?]', materials_path(target_audience: 'Fish')
+        assert_select '.active-filters span.filter-button', count: 0
+      end
+
+      with_settings(solr_enabled: true, obfuscate_filters: true) do
+        get :index, params: { target_audience: 'Fish', operations: 'Data handling' }
+
+        assert_select '.active-filters a.filter-button[href=?]', materials_path(target_audience: 'Fish'), count: 0
+        assert_select '.active-filters span.filter-button[data-filter-link]'
+      end
+    end
+  end
 end
