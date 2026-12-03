@@ -53,7 +53,15 @@ class GlobalSpace
     LearningPathTopic.all
   end
 
+  def sources
+    Source.all
+  end
+
   def default?
+    true
+  end
+
+  def global?
     true
   end
 

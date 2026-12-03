@@ -74,3 +74,15 @@ else
     rake 'tess:check_resource_urls'
   end
 end
+
+if !schedules['record_metrics'].nil?
+  at = schedules['record_metrics']['at']
+  opts = at ? { at: at } : {}
+  every :"#{schedules['record_metrics']['every']}", **opts do
+    rake 'tess:dashboard_metrics'
+  end
+else
+  every :month do
+    rake 'tess:dashboard_metrics'
+  end
+end
