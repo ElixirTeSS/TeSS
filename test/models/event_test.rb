@@ -896,4 +896,26 @@ class EventTest < ActiveSupport::TestCase
     assert_includes @event.instructors.map(&:name), person1.name
     assert_includes @event.instructors.map(&:name), person2.name
   end
+
+  test 'dead_link? and with_dead_links' do
+    dead_resource = events(:one)
+    live_resource = events(:two)
+    monitored_live_resource = events(:month_long_event)
+
+    live_link_monitor = monitored_live_resource.create_link_monitor
+    failing_link_monitor = dead_resource.create_link_monitor
+    4.times { failing_link_monitor.fail!(404) }
+    assert failing_link_monitor.failing?
+    refute live_link_monitor.failing?
+
+    assert dead_resource.dead_link?
+    refute live_resource.dead_link?
+    refute monitored_live_resource.dead_link?
+
+    coll = Event.with_dead_links
+
+    assert_includes coll, dead_resource
+    refute_includes coll, live_resource
+    refute_includes coll, monitored_live_resource
+  end
 end
