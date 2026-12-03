@@ -6,6 +6,10 @@ module HasPeople
     # Define a person role association (e.g., :authors, :contributors)
     # This creates the association and a custom setter that accepts strings, hashes, or Person objects
     def has_person_role(role_name)
+      unless reflect_on_association(:people) # Get all people regardless of role
+        has_many :people, as: :resource, inverse_of: :resource
+      end
+
       role_key = role_name.to_s.singularize
       # Define the association
       has_many role_name, -> { where(role: role_key) }, class_name: 'Person', as: :resource, inverse_of: :resource,

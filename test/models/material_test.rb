@@ -768,4 +768,18 @@ class MaterialTest < ActiveSupport::TestCase
     @material.origin_uri = 'ftp://tess-instance.org/materials/123'
     refute @material.valid?
   end
+
+  test 'people' do
+    material = materials(:interpro)
+
+    assert_empty material.people
+
+    material.contributors = ['John Doe', 'Jane Smith']
+    material.save
+    assert_equal ['John Doe', 'Jane Smith'], material.reload.people.map(&:display_name)
+
+    material.authors = ['Bob Jones']
+    material.save
+    assert_equal ['John Doe', 'Jane Smith', 'Bob Jones'], material.reload.people.map(&:display_name)
+  end
 end
