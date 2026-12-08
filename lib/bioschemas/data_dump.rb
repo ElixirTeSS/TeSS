@@ -34,12 +34,13 @@ module Bioschemas
     end
 
     def bioschemas
+      records = @records.respond_to?(:find_each) ? @records.find_each : @records.each
       if block_given?
-        @records.each do |record|
+        records.each do |record|
           yield record.to_bioschemas.first
         end
       else
-        @records.each.map { |record| record.to_bioschemas.first }
+        records.each.map { |record| record.to_bioschemas.first }
       end
     end
 
