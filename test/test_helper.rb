@@ -93,6 +93,7 @@ class ActiveSupport::TestCase
   teardown do
     User.current_user = nil
     Space.current_space = nil
+    FileUtils.rm_rf(Rails.root.join('public', 'system', "_test#{ENV['TEST_ENV_NUMBER']}"))
   end
 
   # WARNING: Do not be tempted to include Devise TestHelpers here (e.g. include Devise::TestHelpers)
