@@ -52,7 +52,7 @@ module HasTestJob
   end
 
   def test_results_path
-    path_id = Rails.env.test? ? "fakeid_#{model_name.singular}_#{id}" : test_job_id
+    path_id = Rails.env.test? ? "fakeid#{ENV['TEST_ENV_NUMBER']}_#{model_name.singular}_#{id}" : test_job_id
     dir = Rails.root.join('tmp', 'source_test_results')
     dir.mkpath
     dir.join("test_results_#{path_id}.yml")

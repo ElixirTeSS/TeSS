@@ -1,4 +1,4 @@
-base_path = Rails.env.test? ? 'test_sitemaps/' : 'sitemaps/'
+base_path = Rails.env.test? ? "test_sitemaps#{ENV['TEST_ENV_NUMBER']}/" : 'sitemaps/'
 
 # Lambda containing the sitemap content generation, evaluated inside a SitemapGenerator create block.
 # Uses instance_exec so DSL methods (group, add) and route helpers are available via the LinkSet context.
