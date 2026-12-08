@@ -88,7 +88,7 @@ module Bioschemas
     end
 
     def self.file_path_base
-      Rails.root.join('public', 'bioschemas_dumps')
+      Rails.root.join('tmp', 'bioschemas_dumps')
     end
   end
 end
