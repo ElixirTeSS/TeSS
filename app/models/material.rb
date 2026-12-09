@@ -31,6 +31,8 @@ class Material < ApplicationRecord
 
   APPROVAL_STATUS_CODES = APPROVAL_STATUS.invert.freeze
 
+  attr_accessor :preserve_approved_status
+
   if TeSS::Config.solr_enabled
     # :nocov:
     searchable do
@@ -327,8 +329,9 @@ class Material < ApplicationRecord
   end
 
   def approval_required_and_content_changed?
+    return false if preserve_approved_status && approved?   # Keep already-approved resources approved
     return false unless self.class.approval_required?
-    return false if approval_status_changed? # Avoid triggering on status changes itself
+    return false if approval_status_changed?                # Avoid triggering on status changes itself
 
     # Ignore standard system/audit columns
     ignored_columns = %w[updated_at created_at approval_status user_id]

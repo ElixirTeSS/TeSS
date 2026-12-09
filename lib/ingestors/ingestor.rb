@@ -194,6 +194,9 @@ module Ingestors
         resource.space_id ||= source&.space_id
         existing_resource = find_existing(type, resource)
 
+        # keep already-approved resources approved
+        preserve_approved_status = existing_resource&.approved?
+
         next unless responsible_for?(existing_resource, resource, source)
 
         update = existing_resource
@@ -202,6 +205,11 @@ module Ingestors
                    else
                      type.new(resource.to_h)
                    end
+
+        if preserve_approved_status
+          resource.approval_status = :approved
+          resource.preserve_approved_status = true
+        end
 
         resource.language ||= source&.default_language if resource.has_attribute?(:language) && resource.new_record?
 
