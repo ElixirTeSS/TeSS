@@ -42,6 +42,8 @@ VCR.configure do |config|
 end
 
 Sidekiq.testing!(:fake)
+Sidekiq.default_configuration.logger = Rails.logger
+OmniAuth.config.logger = Rails.logger
 
 class ActiveSupport::TestCase
   include SchemaHelper
@@ -157,6 +159,13 @@ class ActiveSupport::TestCase
       self.host = original_host
     else
       @request.host = original_host
+    end
+  end
+
+  def with_country(country, &block)
+    locator = Locator.send(:allocate)
+    locator.stub(:lookup, { 'country' => country }) do
+      Locator.stub(:instance, locator, &block)
     end
   end
 
