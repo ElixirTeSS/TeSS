@@ -53,6 +53,9 @@ Rails.application.configure do
   # Print deprecation notices to the stderr.
   config.active_support.deprecation = :stderr
 
+  # Debug logging (e.g. every SQL query) slows the test suite down; use RAILS_LOG_LEVEL=debug when needed.
+  config.log_level = ENV.fetch('RAILS_LOG_LEVEL', 'warn')
+
   # Raise exceptions for disallowed deprecations.
   config.active_support.disallowed_deprecation = :raise
 

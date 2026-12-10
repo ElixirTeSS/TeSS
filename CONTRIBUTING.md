@@ -166,7 +166,7 @@ TeSS has various levels of documentation that can also be contributed to:
 
 * [Technical documentation](https://github.com/ElixirTeSS/TeSS/tree/master/docs) - mostly related to how to install and configure TeSS (Markdown)
 * [API documentation](https://github.com/ElixirTeSS/TeSS/tree/master/public/api/definitions) - specifications on how TeSS APIs function, with some descriptions and guidance (Swagger 2.0 YAML)
-* User documentation - *Help wanted!* - Guidance for users of TeSS on best practices, how they can automatically register resources, etc. (Markdown?)
+* [User documentation](https://elixirtess.github.io/docs/) - guidance for users across the TeSS Platform on best practices, how they can automatically register resources, etc. (Markdown)
 
 Small changes can be made directly in GitHub. Simply open the relevant file, click the pencil icon to edit, make your change, and click the "Proprose changes" button - GitHub will automatically create a fork, a feature branch and a pull request for you.
 

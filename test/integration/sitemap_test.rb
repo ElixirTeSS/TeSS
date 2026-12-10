@@ -2,7 +2,7 @@ require 'test_helper'
 
 class SitemapTest < ActionDispatch::IntegrationTest
   teardown do
-    dir = Rails.root.join('public', 'test_sitemaps')
+    dir = Rails.root.join('public', "test_sitemaps#{ENV['TEST_ENV_NUMBER']}")
     FileUtils.rm_rf(dir) if dir.exist?
   end
 
@@ -75,7 +75,7 @@ class SitemapTest < ActionDispatch::IntegrationTest
     def raw_sitemap
       uri = URI.parse(@url.strip)
       path = uri.path.delete_prefix('/')
-      path = 'test_sitemaps/sitemap.xml' if path == 'sitemap.xml'
+      path = "test_sitemaps#{ENV['TEST_ENV_NUMBER']}/sitemap.xml" if path == 'sitemap.xml'
       Rails.root.join('public', path).read
     end
   end
@@ -87,7 +87,7 @@ class SitemapTest < ActionDispatch::IntegrationTest
   def parse_space(space)
     # The index URL uses the space's host as both the URL authority and the subdirectory path,
     # since sitemaps are stored under sitemaps/<space.host>/ and served via that same host.
-    index_url = "#{space.url}/test_sitemaps/#{space.host}/sitemap.xml"
+    index_url = "#{space.url}/test_sitemaps#{ENV['TEST_ENV_NUMBER']}/#{space.host}/sitemap.xml"
     LocalSitemapParser.new(index_url, { recurse: true }).to_a.uniq.map(&:strip)
   end
 end
