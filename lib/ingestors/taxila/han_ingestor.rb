@@ -31,20 +31,22 @@ module Ingestors
       def process_han(_url)
         url = 'https://www.han.nl/studeren/scholing-voor-werkenden/laboratorium/'
 
-        event_page = Nokogiri::HTML5.parse(open_url(url.to_s, raise: true)).css('#content > .section--cards-skinny > .section-wrapper > .section__content > .cards-skinny > .cards-skinny-wrapper > .cards-skinny__item > .card-skinny > .card-skinny__content')
+        event_page = Nokogiri::HTML5.parse(open_url(url.to_s, raise: true)).css('.card-program')
         event_page.each_with_index do |el, _idx|
           event = OpenStruct.new
-          event.title = el.css('.card-skinny__content__title').first.text
-          href = el.css('.card-skinny__content__buttons > .buttons > .buttons__button > a').first.get_attribute('href')
+          link = el.css('.card-program__title a').first
+          event.title = link.text.strip
+          href = link.get_attribute('href')
           event.url = href.start_with?('http') ? href : "https://www.han.nl#{href}"
-          event.description = el.css('.card-skinny__content__body').first.text
+          event.description = el.css('.card-program__description').first&.text&.strip
 
           sleep(1) unless Rails.env.test? and File.exist?('test/vcr_cassettes/ingestors/han.yml')
           event_page2 = Nokogiri::HTML5.parse(open_url(event.url.to_s, raise: true))
 
           details_text = extract_details_text(event_page2)
+          hero_text = event_page2.css('.hero-standard__program-start-info .hero-standard__highlighted-text').text.gsub(/\s+/, ' ')
 
-          start_str = details_text[DATE_REGEXP]
+          start_str = hero_text[DATE_REGEXP] || details_text[DATE_REGEXP]
           raise "no date found for #{event.url}" unless start_str
 
           event.start = Time.zone.parse(convert_months(start_str))
