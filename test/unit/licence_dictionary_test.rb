@@ -63,4 +63,17 @@ class LicenceDictionaryTest < ActiveSupport::TestCase
       assert_not_includes common, 'MIT'
     end
   end
+
+  test 'normalize incoming license IDs' do
+    dic = LicenceDictionary.instance
+
+    assert_equal 'Artistic-2.0', dic.normalize_id('https://spdx.org/licenses/Artistic-2.0')
+    assert_equal 'Artistic-2.0', dic.normalize_id('http://spdx.org/licenses/Artistic-2.0')
+    assert_equal 'Artistic-2.0', dic.normalize_id('https://spdx.org/licenses/Artistic-2.0.html')
+    assert_equal 'Artistic-2.0', dic.normalize_id('http://www.perlfoundation.org/artistic_license_2_0')
+    assert_equal 'Artistic-2.0', dic.normalize_id('https://www.perlfoundation.org/artistic-license-20.html')
+    assert_equal 'Artistic-2.0', dic.normalize_id('https://opensource.org/licenses/artistic-license-2.0')
+    assert_equal 'Artistic-2.0', dic.normalize_id('http://www.opensource.org/licenses/Artistic-2.0')
+    assert_nil dic.normalize_id('http://somewhere.else/Artistic-2.0')
+  end
 end

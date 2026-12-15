@@ -1,8 +1,3 @@
-# Dictionary of licences from http://licenses.opendefinition.org/licenses/groups/all.json
-# Converted to yaml and saved to config/dictionaries/licences.yml
-
-# Inspired by SEEK's ImageFileDictionary
-# https://github.com/seek4science/seek/blob/master/lib/seek/image_file_dictionary.rb
 class LicenceDictionary < Dictionary
 
   DEFAULT_FILE = 'licences.yml'
@@ -56,6 +51,8 @@ class LicenceDictionary < Dictionary
     @downcase_mapping = {}
     d.each do |id, data|
       uris = data['see_also'] || []
+      uris << "http://spdx.org/licenses/#{id}"
+      uris << "https://spdx.org/licenses/#{id}"
       uris << data['reference']
       uris << data['details_url']
       uris.reject(&:blank?).each do |uri|
