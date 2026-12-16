@@ -78,7 +78,9 @@ module Ingestors
           # strip the offset: times are stored as Amsterdam wall-clock time, like the listing dates
           next unless Time.zone.parse(start.split('+').first) == event.start
 
-          return Time.zone.parse(finish.split('+').first)
+          # a date-only endDate ('2026-12-02') parses to midnight, before the start: ignore it
+          finish_time = Time.zone.parse(finish.split('+').first)
+          return finish_time if finish_time > event.start
         end
         nil
       end
