@@ -3824,4 +3824,1888 @@ http_interactions:
         href=\"/info/cookies\">cookie disclaimer</a> voor meer informatie.\n            </div>\n
         \       </div>\n    </div>\n</div>\n\t\n</div>\n</body>\n</html>\n"
   recorded_at: Mon, 30 Nov 2026 09:28:49 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rudolf-agricola-school/news-and-events/events/2026/stay-engaged-stay-well-workshop
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-11-30T13:00+01:00" itemprop="startDate"><meta content="2026-11-30T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:33 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/alumni/news-events/events/2026/2026-11-30-jopie-huisman
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-11-30T19:00+01:00" itemprop="startDate"><meta content="2026-11-30T22:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:33 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/fungi2
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-01T20:00+01:00" itemprop="startDate"><meta content="2026-12-01T21:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:34 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/mythos1
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-02T20:00+01:00" itemprop="startDate"><meta content="2026-12-02" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:34 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-helena-barachino
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-03T16:15+01:00" itemprop="startDate"><meta content="2026-12-03T17:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:34 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/2026/1204-guerberof-arenas
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-04T16:15+01:00" itemprop="startDate"><meta content="2026-12-04T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:34 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/planologielezing-met-elanor-boekholt-o-sullivan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-07T15:30+01:00" itemprop="startDate"><meta content="2026-12-07T18:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:34 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rechten/agenda/2026/honouring-and-celebrating-the-work-of-prof-brigit-toebes
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-08T15:00+01:00" itemprop="startDate"><meta content="2026-12-08T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:35 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/research/centre-for-religious-studies/research-centres/crasis/news-events/events/2026-2027/seminar-8december
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-08T16:15+01:00" itemprop="startDate"><meta content="2026-12-08T17:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:35 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/iris-sommer
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-08T20:00+01:00" itemprop="startDate"><meta content="2026-12-08T21:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:35 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/ucg/events/events-2026/applying-to-ucg
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-09T16:00+01:00" itemprop="startDate"><meta content="2026-12-09T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:35 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rechten/agenda/2026/rolinglezing-elies-van-sliedregt
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-09T19:30+01:00" itemprop="startDate"><meta content="2026-12-09T21:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:36 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/library/education-and-research/support/pure/calendar/261210-introduction-pure
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-10T11:00+01:00" itemprop="startDate"><meta content="2026-12-10T12:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:36 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/library/open-access/calendar/261211-webinar-oa
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-11T10:00+01:00" itemprop="startDate"><meta content="2026-12-11T11:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:36 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/gmw/current/academic-ceremonies/calendar-academic-ceremonies/261211-inaugural-lecture-prog-dr-lim-lenferink
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-11T16:15+01:00" itemprop="startDate"><meta content="2026-12-11T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:36 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/2026/1211-lenferink
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-11T16:15+01:00" itemprop="startDate"><meta content="2026-12-11T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-lisna-rahayu
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-14T09:00+01:00" itemprop="startDate"><meta content="2026-12-14T10:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rudolf-agricola-school/news-and-events/events/2026/resources-talkseries-15december
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-15T16:00+01:00" itemprop="startDate"><meta content="2026-12-15T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/espfcoll16dec
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-16T15:00+01:00" itemprop="startDate"><meta content="2026-12-16T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/alumni/news-events/events/2026/2026-12-17hongkong
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-17T18:30+01:00" itemprop="startDate"><meta content="2026-12-17T20:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rcs/news/events/2026/phd-ceremony-roberto-jones-romo
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2026-12-18T12:45+01:00" itemprop="startDate"><meta content="2026-12-18" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:37 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-irma-yusfida
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-07T11:00+01:00" itemprop="startDate"><meta content="2027-01-07T12:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-marquis-yip
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-07T14:30+01:00" itemprop="startDate"><meta content="2027-01-07T16:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/ucg/events/events-2026/meet-the-ucg-community
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-13T16:00+01:00" itemprop="startDate"><meta content="2027-01-13T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://myuniversity.rug.nl/frw/news/agenda/phd-ceremony-zeqiang-pan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/F5Networks-SSO-Req?SSO_ORIG_URI=aHR0cHM6Ly9teXVuaXZlcnNpdHkucnVnLm5sL2Zydy9uZXdzL2FnZW5kYS9waGQtY2VyZW1vbnktemVxaWFuZy1wYW4%3D
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/F5Networks-SSO-Req?SSO_ORIG_URI=aHR0cHM6Ly9teXVuaXZlcnNpdHkucnVnLm5sL2Zydy9uZXdzL2FnZW5kYS9waGQtY2VyZW1vbnktemVxaWFuZy1wYW4%3D
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/my.policy
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/my.policy
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/my.logout.php3?errorcode=19
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/my.logout.php3?errorcode=19
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:38 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/2027/0114-aihealthcare
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-14T09:30+01:00" itemprop="startDate"><meta content="2027-01-14T16:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0115-broekhuizen
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-15T16:15+01:00" itemprop="startDate"><meta content="2027-01-15T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://myuniversity.rug.nl/frw/news/agenda/phd-ceremony-tiankun-li
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/F5Networks-SSO-Req?SSO_ORIG_URI=aHR0cHM6Ly9teXVuaXZlcnNpdHkucnVnLm5sL2Zydy9uZXdzL2FnZW5kYS9waGQtY2VyZW1vbnktdGlhbmt1bi1saQ%3D%3D
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/F5Networks-SSO-Req?SSO_ORIG_URI=aHR0cHM6Ly9teXVuaXZlcnNpdHkucnVnLm5sL2Zydy9uZXdzL2FnZW5kYS9waGQtY2VyZW1vbnktdGlhbmt1bi1saQ%3D%3D
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/my.policy
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/my.policy
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 302
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+      Location:
+      - https://sp.ucms.rug.nl/my.logout.php3?errorcode=19
+    body:
+      encoding: UTF-8
+      string: ''
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://sp.ucms.rug.nl/my.logout.php3?errorcode=19
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/library/open-access/calendar/270120-webinar-oa
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-20T14:00+01:00" itemprop="startDate"><meta content="2027-01-20T15:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/tfcoll20jan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-20T15:00+01:00" itemprop="startDate"><meta content="2027-01-20T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-ozge-ozer
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-21T11:00+01:00" itemprop="startDate"><meta content="2027-01-21T12:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:39 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/2201-vanderzwan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-22T16:15+01:00" itemprop="startDate"><meta content="2027-01-22T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/cf/events/upcoming-events/oratie-natascha-van-der-zwan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-22T16:15+01:00" itemprop="startDate"><meta content="2027-01-22T17:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/alumni/news-events/events/2026/2027-01-23-kennis-in-actie
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-23T13:00+01:00" itemprop="startDate"><meta content="2027-01-23T18:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-asri-samsu
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-25T09:00+01:00" itemprop="startDate"><meta content="2027-01-25T10:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/library/calendar/270125-new-years-event
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-25T16:00+01:00" itemprop="startDate"><meta content="2027-01-25T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/graduate-research-day
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-26T14:00+01:00" itemprop="startDate"><meta content="2027-01-26T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:40 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/ppe/ppecoll27jan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-27T15:00+01:00" itemprop="startDate"><meta content="2027-01-27T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/fungi3
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-27T20:00+01:00" itemprop="startDate"><meta content="2027-01-27T21:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/frw/news/agenda/phd-ceremony-fika-novitasari
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-28T09:00+01:00" itemprop="startDate"><meta content="2027-01-28T10:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/education/bachelor/bachelor-open-day/agenda/datum-open-dag-januari
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-01-29T10:00+01:00" itemprop="startDate"><meta content="2027-01-29T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/griphespfcoll03feb
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-03T15:00+01:00" itemprop="startDate"><meta content="2027-02-03T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/mythos3
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-04T20:00+01:00" itemprop="startDate"><meta content="2027-02-04" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:41 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/gmw/current/academic-ceremonies/calendar-academic-ceremonies/270205-inaugural-lecture-prof-dr-j-brouwer
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-05T14:15+01:00" itemprop="startDate"><meta content="2027-02-05T15:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:42 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/020514-15-brouwer
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-05T14:15+01:00" itemprop="startDate"><meta content="2027-02-05T15:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:42 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/020516-15-debeer
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-05T16:15+01:00" itemprop="startDate"><meta content="2027-02-05T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:42 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/gfcoll17feb
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-24T15:00+01:00" itemprop="startDate"><meta content="2027-02-24T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:43 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0212-bruijn
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-12T16:15+01:00" itemprop="startDate"><meta content="2027-02-12T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:43 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/calendar/studium-generale/fungi4
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-16T20:00+01:00" itemprop="startDate"><meta content="2027-02-16T21:30+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:43 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/ppe/ppecoll17feb
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-17T15:00+01:00" itemprop="startDate"><meta content="2027-02-17T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:43 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0219-dijkstra
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-02-19T16:15+01:00" itemprop="startDate"><meta content="2027-02-19T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:44 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rcs/news/events/2027/270304-een-dag-student-religiewetenschappen
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-04T11:00+01:00" itemprop="startDate"><meta content="2027-03-04T16:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:44 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rcs/news/events/2027/270304-een-dag-student-theologie
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-04T11:00+01:00" itemprop="startDate"><meta content="2027-03-04T16:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:44 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0305-lagaay
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-05T16:15+01:00" itemprop="startDate"><meta content="2027-03-05T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:45 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/espfcoll10march
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-10T15:00+01:00" itemprop="startDate"><meta content="2027-03-10T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:45 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/education/master/master-open-day/agenda/master-open-dag-12-maart-2027
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-12T10:00+01:00" itemprop="startDate"><meta content="2027-03-12T20:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:45 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/tfcoll17mar
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-17T15:00+01:00" itemprop="startDate"><meta content="2027-03-17T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:45 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/031914-15-quax
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-19T14:15+01:00" itemprop="startDate"><meta content="2027-03-19T15:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:46 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0319-ravenzwaaijvan
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-19T16:15+01:00" itemprop="startDate"><meta content="2027-03-19T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:46 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/031916-15-vanderjagt
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-19T16:15+01:00" itemprop="startDate"><meta content="2027-03-19T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:46 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/gfcoll24mar
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-03-24T15:00+01:00" itemprop="startDate"><meta content="2027-03-24T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:46 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/gmw/current/academic-ceremonies/calendar-academic-ceremonies/270402-inaugural-lecture-prof-dr-h-j-conradi
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-02T16:15+01:00" itemprop="startDate"><meta content="2027-04-02T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:46 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0402-conradi
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-02T16:15+01:00" itemprop="startDate"><meta content="2027-04-02T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:47 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0409-cornelissen
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-09T16:15+01:00" itemprop="startDate"><meta content="2027-04-09T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:47 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/education/bachelor/bachelor-open-day/agenda/datum-open-dag-april
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-10T10:00+01:00" itemprop="startDate"><meta content="2027-04-10T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:47 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/tfcoll14apr
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-14T15:00+01:00" itemprop="startDate"><meta content="2027-04-14T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:47 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0416-yakar
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-16T16:15+01:00" itemprop="startDate"><meta content="2027-04-16T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:47 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/about-ug/latest-news/events/inauguration/0423-guenther
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-04-23T14:15+01:00" itemprop="startDate"><meta content="2027-04-23T15:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:48 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/gfcol12may
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-05-12T15:00+01:00" itemprop="startDate"><meta content="2027-05-12T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:48 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/espfcoll19may
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-05-19T15:00+01:00" itemprop="startDate"><meta content="2027-05-19T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:48 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/filosofie/organization/news-and-events/events/2026/griphcoll26may
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-05-26T15:00+01:00" itemprop="startDate"><meta content="2027-05-26T17:00+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:48 GMT
+- request:
+    method: get
+    uri: https://www.rug.nl/rechten/congressen/archief/2027/letselschadecongres/
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - '*/*'
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: ''
+    headers:
+      Content-Type:
+      - text/html;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: <html><body><div itemscope itemtype="https://schema.org/Event"><meta content="2027-10-04T10:30+01:00" itemprop="startDate"><meta content="2027-10-04T16:15+01:00" itemprop="endDate"></div></body></html>
+  recorded_at: Wed, 16 Dec 2026 13:53:48 GMT
 recorded_with: VCR 6.2.0

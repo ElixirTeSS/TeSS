@@ -45,9 +45,10 @@ module Ingestors
 
           event.start = parse_rug_date(facets.dig('eventDate', 'value'))
           event.end = parse_rug_date(facets.dig('eventEnd', 'value'))
-          # Without an explicit end, use the start date (default times are applied on save),
-          # or one hour after the start if a start time is given.
-          event.end ||= event.start.hour.zero? ? event.start : event.start + 1.hour
+          # Date-only events without an end: use the start date (default times are applied on save).
+          # Timed events without an end: the detail page's schema.org endDate, else one hour.
+          event.end ||= event.start if event.start.hour.zero?
+          event.end ||= detail_end_time(event) || event.start + 1.hour
 
           event.source = 'RUG'
           event.timezone = 'Amsterdam'
@@ -62,6 +63,24 @@ module Ingestors
       # JSON string values may still contain HTML entities (e.g. '&amp;', '&nbsp;')
       def html_to_text(value)
         Nokogiri::HTML5.fragment(value.to_s).text.gsub("\u00A0", ' ')
+      end
+
+      # A detail page can list several events; take the endDate of the one starting at event.start.
+      def detail_end_time(event)
+        sleep(1) unless Rails.env.test? and File.exist?('test/vcr_cassettes/ingestors/rug.yml')
+        html = open_url(event.url)
+        return nil if html.nil?
+
+        Nokogiri::HTML5.parse(html).css("[itemtype='https://schema.org/Event']").each do |el|
+          start = el.at_css("meta[itemprop='startDate']")&.get_attribute('content')
+          finish = el.at_css("meta[itemprop='endDate']")&.get_attribute('content')
+          next if start.blank? || finish.blank?
+          # strip the offset: times are stored as Amsterdam wall-clock time, like the listing dates
+          next unless Time.zone.parse(start.split('+').first) == event.start
+
+          return Time.zone.parse(finish.split('+').first)
+        end
+        nil
       end
 
       # Dates are formatted as 'dd-mm-yyyy' or 'dd-mm-yyyy HH:MM' (local Amsterdam time)

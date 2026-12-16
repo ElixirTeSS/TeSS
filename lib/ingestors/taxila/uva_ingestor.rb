@@ -12,8 +12,9 @@ module Ingestors
       # The UvA sites (e.g. https://uba.uva.nl/en/events, https://dsc.uva.nl/events) are Nuxt apps
       # backed by Sanity. The old Hippo `_restapi/list-json` endpoint is gone; the event list is
       # now server-side rendered into the page's `__NUXT_DATA__` payload (devalue-encoded JSON),
-      # so we read the listing from there. Only the first page of the list (20 items) is
-      # server-rendered.
+      # so we read the listing from there.
+      # shortcut: only the first page (30 items) is server-rendered; later pages come from a
+      # GraphQL API that requires an auth token. If a source exceeds one page, a message is logged.
       WRAPPER_TYPES = %w[Reactive ShallowReactive Ref ShallowRef EmptyRef EmptyShallowRef].freeze
 
       def read(url)
@@ -41,6 +42,11 @@ module Ingestors
 
         organizer = document['breadcrumb']&.first&.fetch('label', nil)
         items = document.dig('paginatedListItems', 'listItems') || []
+        total_pages = document.dig('paginatedListItems', 'totalPages').to_i
+        if total_pages > 1
+          @messages << "Only page 1 of #{total_pages} read from #{url} " \
+                       "(#{items.size} of #{document.dig('paginatedListItems', 'totalItems')} items)"
+        end
 
         items.each do |item|
           next unless item['_type'] == 'event'

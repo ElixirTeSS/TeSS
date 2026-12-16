@@ -66,7 +66,7 @@ class RugIngestorTest < ActiveSupport::TestCase
       assert_equal 'RUG', event.source
       assert_equal 'Amsterdam', event.timezone
       assert_equal Time.zone.parse('Thu, 17 Dec 2026 18:30:00.000000000 UTC +00:00'), event.start
-      assert_equal Time.zone.parse('Thu, 17 Dec 2026 19:30:00.000000000 UTC +00:00'), event.end
+      assert_equal Time.zone.parse('Thu, 17 Dec 2026 20:30:00.000000000 UTC +00:00'), event.end
       assert_equal 'Belly and the Beer (G/F, 21 Elgin Street, Soho, Central, Hong Kong)', event.venue
       assert event.description.start_with?('For all alumni in Hong Kong:')
 
