@@ -1,24 +1,12 @@
 ---
 http_interactions:
 - request:
-    method: post
-    uri: https://www.utwente.nl/wh_services/utwente_base/rpc/GetNEOItems
+    method: get
+    uri: https://www.utwente.nl/en/about-us/news-events-ceremonies/events/
     body:
-      encoding: UTF-8
-      string: '{"id":1,"method":"GetNEOItems","params":[414426,"event","",null,{"skip":0,"archive":false,"tag":0}]}'
-    headers:
-      Accept:
-      - application/json
-      User-Agent:
-      - rest-client/2.1.0 (linux x86_64) ruby/3.4.9
-      Content-Type:
-      - application/json
-      Content-Length:
-      - '105'
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
-      Host:
-      - www.utwente.nl
+      encoding: US-ASCII
+      string: ''
+    headers: {}
   response:
     status:
       code: 200
@@ -27,49 +15,26 @@ http_interactions:
       Server:
       - nginx
       Content-Type:
-      - application/json
-      Transfer-Encoding:
-      - chunked
-      Connection:
-      - keep-alive
-      Vary:
-      - Accept-Encoding
-      Strict-Transport-Security:
-      - max-age=31536000
-      X-Frame-Options:
-      - SAMEORIGIN
-      X-Xss-Protection:
-      - 1; mode=block
-      Content-Security-Policy:
-      - frame-ancestors 'self' https://webhare.utwente.nl
-      Cache-Control:
-      - no-cache
+      - text/html; charset=utf-8
     body:
-      encoding: ASCII-8BIT
-      string: '{"error":null,"id":1,"result":{"archive":false,"items":[{"addthisdata":{"allday":false,"description":"<p
-        class=\"normal\">Our world today is plagued by numerous wars and conflicts.<\/p>","enddate":"22/09/2026
-        21:00","startdate":"22/09/2026 19:30"},"dateformatted":"Tue 22 Sep 2026 19:30
-        - 21:00","description":"Our world today is plagued by numerous wars and conflicts.","id":996952,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/9/996952/lets-make-peace-work","location":"Vrijhof
-        - Amphitheater","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/i0/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i1/data.avif","subtitle":"Lecture","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/i2/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i3/data.avif","tags":[{"filter":"categories","id":417879,"tag":"Studium
-        Generale"}],"title":"Let’s make peace work"}],"links":[{"id":996952,"suburl":"2026/9/996952/lets-make-peace-work"}],"moreitems":true,"skip":0,"tag":0,"totalresults":2}}'
-  recorded_at: Wed, 16 Sep 2026 12:00:00 GMT
+      encoding: UTF-8
+      string: <!doctype html><html lang=en><head><title>Events | University of Twente</title><script
+        type=application/json id=wh-config>{"siteRoot":"https://www.utwente.nl/en/about-us/","site":{},"obj":{},"dtapStage":"production","wrd:auth":{"cookiename":"webharelogin-0-9ce36b86"},"utwente_base:pagefilters":{"customFilter":"neoFilter","filtername":"neo-filter","filters":[{"name":"period","title":"","type":"daterange"}],"options":{"showtextsearch":true,"startAtFirstRun":true}},"utwente_base:neopage":{"baseurl":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/","neotoken":"5ou2kCKzawgaoCfGMfYh56nG8G6wfBWqU2H2aXZ0u4mPyZpQhBSfNiXFdoLcig2XWcALsY-k.2QALXw6vaeqTcag7.h3LxgHeDqnwb_Flt9IrEUA","objid":414426,"photoplaceholder":"https://utwente.becdn.net/.wh/ea/uc/i7736b1570102491c0200eef4f602f4c9fc1e60a650290701c3a401ee0085/universiteit-twente-letters.avif","photoplaceholder_2x":"https://utwente.becdn.net/.wh/ea/uc/if733eff70102491c0200eef4f602f4c9fc1e60a650290701c34803dc0185/universiteit-twente-letters.avif","subtype":"","suburl":"","summaryplaceholder":"https://utwente.becdn.net/.wh/ea/uc/i41c577ee0102491c0200eef4f602f4c9fc1e60a650290701c33a003a0085/universiteit-twente-letters.avif","summaryplaceholder_2x":"https://utwente.becdn.net/.wh/ea/uc/if514dbbd0102491c0200eef4f602f4c9fc1e60a650290701c37400740085/universiteit-twente-letters.avif","type":"event"},"utwente_base:nextpager":{"predictions":["https://www.utwente.nl/en/about-us/news-events-ceremonies/events-for-externals/","https://www.utwente.nl/en/about-us/news-events-ceremonies/events/","https://www.utwente.nl/en/about-us/news-events-ceremonies/events/","https://www.utwente.nl/en/about-us/news-events-ceremonies/events/","https://www.utwente.nl/en/about-us/news-events-ceremonies/"]},"utwente_design:theme":{"colorScheme":["hsl(327
+        100% 41%)","hsl(348 89% 41%)","hsl(350 57% 33%)","hsl(212 100% 19%)","hsl(192
+        100% 31%)","hsl(132 28% 40%)","hsl(172 100% 20%)","hsl(265 48% 34%)"]},"utwente_design:universe":{"elements":[{"name":"Aladin","filename":"aladin.svg","usage":["default"]},{"name":"Extent","filename":"extent.svg","usage":["default"]},{"name":"Honey","filename":"honey.svg","usage":["default"]},{"name":"Oma","filename":"oma.svg","usage":["default"]},{"name":"Trachea","filename":"trachea.svg","usage":["default","techmed"]}]},"utwente_design:utilitymenu":{"utwenteRoot":"https://www.utwente.nl/","peopleRoot":"https://people.utwente.nl/"}}</script></head><body><main><div
+        class=neopage-items></div></main></body></html>
+  recorded_at: Mon, 30 Nov 2026 12:00:00 GMT
 - request:
     method: post
     uri: https://www.utwente.nl/wh_services/utwente_base/rpc/GetNEOItems
     body:
       encoding: UTF-8
-      string: '{"id":1,"method":"GetNEOItems","params":[414426,"event","",null,{"skip":10,"archive":false,"tag":0}]}'
+      string: '{"id":1,"method":"GetNEOItems","params":["5ou2kCKzawgaoCfGMfYh56nG8G6wfBWqU2H2aXZ0u4mPyZpQhBSfNiXFdoLcig2XWcALsY-k.2QALXw6vaeqTcag7.h3LxgHeDqnwb_Flt9IrEUA",null,{"skip":0,"archive":false,"tag":0}]}'
     headers:
       Accept:
       - application/json
-      User-Agent:
-      - rest-client/2.1.0 (linux x86_64) ruby/3.4.9
       Content-Type:
       - application/json
-      Content-Length:
-      - '106'
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
       Host:
       - www.utwente.nl
   response:
@@ -81,29 +46,112 @@ http_interactions:
       - nginx
       Content-Type:
       - application/json
-      Transfer-Encoding:
-      - chunked
-      Connection:
-      - keep-alive
-      Vary:
-      - Accept-Encoding
-      Strict-Transport-Security:
-      - max-age=31536000
-      X-Frame-Options:
-      - SAMEORIGIN
-      X-Xss-Protection:
-      - 1; mode=block
-      Content-Security-Policy:
-      - frame-ancestors 'self' https://webhare.utwente.nl
-      Cache-Control:
-      - no-cache
     body:
-      encoding: ASCII-8BIT
+      encoding: UTF-8
       string: '{"error":null,"id":1,"result":{"archive":false,"items":[{"addthisdata":{"allday":false,"description":"<p
-        class=\"normal\">After finishing his study Applied Physics.<\/p>","enddate":"29/09/2026
-        21:00","startdate":"29/09/2026 19:30"},"dateformatted":"Tue 29 Sep 2026 19:30
-        - 21:00","description":"After finishing his study Applied Physics.","id":997304,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/9/997304/founding-father-of-asml-martin-van-den-brink","location":"Vrijhof
-        - Amphitheater","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/i4/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i5/data.avif","subtitle":"Interview","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/i6/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i7/data.avif","tags":[{"filter":"categories","id":417879,"tag":"Studium
-        Generale"}],"title":"Founding Father of ASML – Martin van den Brink"}],"links":[{"id":997304,"suburl":"2026/9/997304/founding-father-of-asml-martin-van-den-brink"}],"moreitems":false,"skip":10,"tag":0,"totalresults":2}}'
-  recorded_at: Wed, 16 Sep 2026 12:00:01 GMT
-recorded_with: VCR 6.2.0
+        class=\"normal\">Home, hearth and kitchen: that was the woman’s domain! Or
+        at least, that was the norm for a very long time. It was not until 1922, for
+        example, that Dutch women were able to vote. But after that, women’s lives
+        in the Netherlands changed dramatically. In her book <i>De omwenteling of
+        de eeuw van de vrouw</i> (2022), bestselling author <b>Suzanna Jansen</b>
+        describes the past century from the perspective of women. Drawing on personal
+        stories from her own family history, she reveals the roots of the gender relations
+        that still underpin our society and which sometimes resurface. Consider, for
+        instance, the trend to banish women back into the home. Jansen has written
+        a large number of award-winning books, such as <i>Het pauperparadijs</i> (2008).</p>\n","enddate":"01/12/2026
+        21:00","startdate":"01/12/2026 19:30"},"dateformatted":"Tue 1 Dec 2026 19:30
+        - 21:00","description":"Home, hearth and kitchen: that was the woman’s domain!
+        Or at least, that was the norm for a very long time. It was not until 1922,
+        for example, that Dutch women were able to vote. But after that, women’s lives
+        in the Netherlands changed dramatically. In her book De omwenteling of de
+        eeuw van de vrouw (2022), bestselling author Suzanna Jansen describes the
+        past century from the perspective of women. Drawing on personal stories from
+        her own family history, she reveals the roots of the gender relations that
+        still underpin our society and which sometimes resurface. Consider, for instance,
+        the trend to banish women back into the home. Jansen has written a large number
+        of award-winning books, such as Het pauperparadijs (2008).","id":1003076,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/12/1003076/the-century-of-women","location":"Vrijhof
+        - Amphitheater","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/i8ebd943501022c830405cf9e90025fd4ffa9a02579a90701c3a401ee0085/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i1c57796e01022c830405cf9e90025fd4ffa9a02579a90701c34803dc0185/data.avif","subtitle":"Lecture","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/ibc72191501022c830405cf9e90025fd4ffa9a02579a90701c33a003a0085/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i26be9e5101022c830405cf9e90025fd4ffa9a02579a90701c37400740085/data.avif","tags":[{"filter":"categories","id":417879,"tag":"Studium
+        Generale"}],"title":"The Century of Women"},{"addthisdata":{"allday":false,"description":"<p
+        class=\"normal\">The spider as a chemist, the termite as an architect, or
+        a swarm as an example of collaboration. Current global challenges, such as
+        the drive towards greater sustainability, call for new ways of thinking. Biomimicry
+        draws inspiration for this from natural forms, processes and ecosystems –
+        3.8 billion years of Research &amp; Development. Industrial designer <b>Annemarit
+        van Broekhoven</b>, author of <i>De bionische vogel</i> - <i>Vogels als inspiratiebron
+        voor creatieve en duurzame oplossingen</i>, provides practical examples. <b>Dr.
+        Jasper van Weerd </b>demonstrates how, with his UT spin-off <i>LipoCoat</i>,
+        he manufactures coatings for medical devices, preventing micro-organisms from
+        growing on items such as contact lenses, catheters and implants. And most
+        importantly: they are derived from natural cell membranes.</p>\n","enddate":"10/12/2026
+        22:00","startdate":"10/12/2026 20:00"},"dateformatted":"Thu 10 Dec 2026 20:00
+        - 22:00","description":"The spider as a chemist, the termite as an architect,
+        or a swarm as an example of collaboration. Current global challenges, such
+        as the drive towards greater sustainability, call for new ways of thinking.
+        Biomimicry draws inspiration for this from natural forms, processes and ecosystems
+        – 3.8 billion years of Research & Development. Industrial designer Annemarit
+        van Broekhoven, author of De bionische vogel - Vogels als inspiratiebron voor
+        creatieve en duurzame oplossingen, provides practical examples. Dr. Jasper
+        van Weerd demonstrates how, with his UT spin-off LipoCoat, he manufactures
+        coatings for medical devices, preventing micro-organisms from growing on items
+        such as contact lenses, catheters and implants. And most importantly: they
+        are derived from natural cell membranes.","id":1003086,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/12/1003086/technology-from-nature-biomimicry","location":"Concordia","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/i474045d2010253840405319095020e9176f1472f407a0701c3a401ee0085/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i5e9f3141010253840405319095020e9176f1472f407a0701c34803dc0185/data.avif","subtitle":"Science
+        Café Enschede","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/ia13550df010253840405319095020e9176f1472f407a0701c33a003a0085/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i262063b7010253840405319095020e9176f1472f407a0701c37400740085/data.avif","tags":[{"filter":"categories","id":417879,"tag":"Studium
+        Generale"}],"title":"Technology from nature: biomimicry"}],"links":[{"id":1003076,"suburl":"2026/12/1003076/the-century-of-women"},{"id":1003086,"suburl":"2026/12/1003086/technology-from-nature-biomimicry"}],"moreitems":true,"skip":0,"tag":0,"totalresults":4}}'
+  recorded_at: Mon, 30 Nov 2026 12:00:00 GMT
+- request:
+    method: post
+    uri: https://www.utwente.nl/wh_services/utwente_base/rpc/GetNEOItems
+    body:
+      encoding: UTF-8
+      string: '{"id":1,"method":"GetNEOItems","params":["5ou2kCKzawgaoCfGMfYh56nG8G6wfBWqU2H2aXZ0u4mPyZpQhBSfNiXFdoLcig2XWcALsY-k.2QALXw6vaeqTcag7.h3LxgHeDqnwb_Flt9IrEUA",null,{"skip":10,"archive":false,"tag":0}]}'
+    headers:
+      Accept:
+      - application/json
+      Content-Type:
+      - application/json
+      Host:
+      - www.utwente.nl
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - nginx
+      Content-Type:
+      - application/json
+    body:
+      encoding: UTF-8
+      string: '{"error":null,"id":1,"result":{"archive":false,"items":[{"addthisdata":{"allday":false,"description":"<p
+        class=\"normal\">Will you be attending the <b>online information meeting (in
+        Dutch)</b> of our part-time <a href=\"https://www.utwente.nl/nl/pld/executive-opleidingen/master-risicomanagement/\">master
+        programme Risk Management</a> on February 4? During this meeting participants
+        will share their experiences with you. Next to that, there is plenty of time
+        to ask the programme team questions about this unique part-time programme.
+        We hope to see you! We kindly ask you to register by using <a href=\"https://www.utwente.nl/nl/pld/executive-opleidingen/master-risicomanagement/informatiebijeenkomst/\">this
+        online form.</a></p>\n","enddate":"04/02/2027 13:00","startdate":"04/02/2027
+        12:00"},"dateformatted":"Thu 4 Feb 2027 12:00 - 13:00","description":"Will
+        you be attending the online information meeting (in Dutch) of our part-time
+        master programme Risk Management on February 4? During this meeting participants
+        will share their experiences with you. Next to that, there is plenty of time
+        to ask the programme team questions about this unique part-time programme.
+        We hope to see you! We kindly ask you to register by using this online form.","id":300887,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2027/2/300887/online-infosession-parttime-master-risk-management","location":"Online","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/ib9a86d0901024a9bd80277085a025bc2b1ab476a02d00701c3a401ee0085/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/ie0ed9fed01024a9bd80277085a025bc2b1ab476a02d00701c34803dc0185/data.avif","subtitle":"","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/i477eb3b701024a9bd80277085a025bc2b1ab476a02d00701c33a003a0085/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/i3206f50501024a9bd80277085a025bc2b1ab476a02d00701c37400740085/data.avif","tags":[{"filter":"categories","id":1706325,"tag":"Lifelong
+        Learning"},{"filter":"categories","id":417881,"tag":"Study orientation"}],"title":"Online
+        infosession parttime Master Risk Management"},{"addthisdata":{"allday":false,"description":"<p
+        class=\"normal\">Will you be attending the <b>online information meeting </b>of
+        our parttime programme Master <a href=\"https://www.utwente.nl/nl/pld/executive-opleidingen/master-publiek-management/\">Public
+        Management</a> on <b>February 9?</b> During this meeting participants will
+        share their experiences with you. Next to that, there is plenty of time to
+        ask the programme team questions about this unique part-time programme. We
+        hope to see you! We kindly ask you to register by using this <a href=\"https://www.utwente.nl/nl/pld/executive-opleidingen/master-publiek-management/informatiebijeenkomst/\">online
+        form</a>.  </p>\n","enddate":"09/02/2027 13:00","startdate":"09/02/2027 12:00"},"dateformatted":"Tue
+        9 Feb 2027 12:00 - 13:00","description":"Will you be attending the online
+        information meeting of our parttime programme Master Public Management on
+        February 9? During this meeting participants will share their experiences
+        with you. Next to that, there is plenty of time to ask the programme team
+        questions about this unique part-time programme. We hope to see you! We kindly
+        ask you to register by using this online form.","id":311790,"link":"https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2027/2/311790/online-infosession-parttime-master-public-management","location":"Online","photoalt":"","photolink":"https://utwente.becdn.net/.wh/ea/uc/i3c8bfa2b01022053e1029159aa01c81f334c902b8abd0701c3a401ee0085/data.avif","photolink_2x":"https://utwente.becdn.net/.wh/ea/uc/if11c58d001022053e1029159aa01c81f334c902b8abd0701c34803dc0185/data.avif","subtitle":"","summaryphotoalt":"","summaryphotolink":"https://utwente.becdn.net/.wh/ea/uc/id5b4858e01022053e1029159aa01c81f334c902b8abd0701c33a003a0085/data.avif","summaryphotolink_2x":"https://utwente.becdn.net/.wh/ea/uc/ic21ba60401022053e1029159aa01c81f334c902b8abd0701c37400740085/data.avif","tags":[{"filter":"categories","id":417886,"tag":"Alumni"},{"filter":"categories","id":1706325,"tag":"Lifelong
+        Learning"},{"filter":"categories","id":417881,"tag":"Study orientation"}],"title":"Online
+        infosession parttime Master Public Management"}],"links":[{"id":300887,"suburl":"2027/2/300887/online-infosession-parttime-master-risk-management"},{"id":311790,"suburl":"2027/2/311790/online-infosession-parttime-master-public-management"}],"moreitems":false,"skip":10,"tag":0,"totalresults":4}}'
+  recorded_at: Mon, 30 Nov 2026 12:00:00 GMT
+recorded_with: VCR 6.0.0

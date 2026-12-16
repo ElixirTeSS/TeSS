@@ -22,12 +22,12 @@ class UtwenteIngestorTest < ActiveSupport::TestCase
     ingestor = Ingestors::Taxila::UtwenteIngestor.new
 
     # check event doesn't
-    new_title = 'Let’s make peace work'
-    new_url = 'https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/9/996952/lets-make-peace-work'
+    new_title = 'The Century of Women'
+    new_url = 'https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/12/1003076/the-century-of-women'
     refute Event.where(title: new_title, url: new_url).any?
 
-    # run task, cassette covers 2 pages (skip: 0, then skip: 10) to exercise pagination
-    assert_difference 'Event.count', 2 do
+    # run task, cassette covers the events page (for the neotoken) and 2 RPC pages (skip: 0, then skip: 10) to exercise pagination
+    assert_difference 'Event.count', 4 do
       freeze_time(2019) do
         VCR.use_cassette('ingestors/utwente') do
           ingestor.read(source.url)
@@ -36,9 +36,9 @@ class UtwenteIngestorTest < ActiveSupport::TestCase
       end
     end
 
-    assert_equal 2, ingestor.events.count
+    assert_equal 4, ingestor.events.count
     assert ingestor.materials.empty?
-    assert_equal 2, ingestor.stats[:events][:added]
+    assert_equal 4, ingestor.stats[:events][:added]
     assert_equal 0, ingestor.stats[:events][:updated]
     assert_equal 0, ingestor.stats[:events][:rejected]
 
@@ -51,11 +51,12 @@ class UtwenteIngestorTest < ActiveSupport::TestCase
     # check other fields
     assert_equal 'Amsterdam', event.timezone
     assert_equal 'University of Twente', event.organizer
-    assert_equal Time.zone.parse('Tue, 22 Sep 2026 19:30:00 +0000'), event.start
-    assert_equal Time.zone.parse('Tue, 22 Sep 2026 21:00:00 +0000'), event.end
+    assert_equal Time.zone.parse('Tue, 01 Dec 2026 19:30:00 +0000'), event.start
+    assert_equal Time.zone.parse('Tue, 01 Dec 2026 21:00:00 +0000'), event.end
     assert_equal 'Vrijhof - Amphitheater', event.venue
+    assert_equal ['Studium Generale'], event.keywords
 
     # second page came through too
-    assert Event.where(title: 'Founding Father of ASML – Martin van den Brink').any?
+    assert Event.where(title: 'Online infosession parttime Master Risk Management').any?
   end
 end

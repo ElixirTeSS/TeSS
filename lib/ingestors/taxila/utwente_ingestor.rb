@@ -11,11 +11,11 @@ module Ingestors
         }
       end
 
-      # The events page is a client-rendered app that fetches its data from this fixed WebHare
-      # JSON-RPC endpoint - it doesn't move when the page URL does. OBJID identifies the events
-      # section in UT's CMS; it would only need updating if UT restructures their site again.
+      # The events page is a client-rendered app that fetches its data from this WebHare JSON-RPC
+      # endpoint. The page embeds its config (incl. a signed `neotoken` identifying the events
+      # section) in a <script id="wh-config"> JSON blob; GetNEOItems takes that token, so we read
+      # it from the configured page on every run instead of hardcoding it.
       RPC_URL = 'https://www.utwente.nl/wh_services/utwente_base/rpc/GetNEOItems'
-      OBJID = 414426
       PAGE_SIZE = 10
       MAX_PAGES = 50 # safety cap in case the API never reports moreitems: false
 
@@ -33,6 +33,7 @@ module Ingestors
       private
 
       def process_utwente(url)
+        neotoken = fetch_neotoken(url)
         skip = 0
         MAX_PAGES.times do
           response = get_json_response(RPC_URL, method: :post, referrer: url,
@@ -43,8 +44,10 @@ module Ingestors
             payload: {
               id: 1,
               method: 'GetNEOItems',
-              params: [OBJID, 'event', '', nil, { skip: skip, archive: false, tag: 0 }]
+              params: [neotoken, nil, { skip: skip, archive: false, tag: 0 }]
             }.to_json)
+
+          raise "RPC error: #{response['error']}" if response['error']
 
           result = response['result']
           result['items'].each do |item|
@@ -69,6 +72,15 @@ module Ingestors
           break unless result['moreitems']
           skip += PAGE_SIZE
         end
+      end
+
+      def fetch_neotoken(url)
+        page = Nokogiri::HTML(open_url(url, raise: true).read)
+        config = JSON.parse(page.at_css('script#wh-config')&.text || '{}')
+        token = config.dig('utwente_base:neopage', 'neotoken')
+        raise 'Could not find utwente_base:neopage neotoken in page wh-config' if token.blank?
+
+        token
       end
     end
   end
