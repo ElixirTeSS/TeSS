@@ -83,6 +83,10 @@ module Ingestors
           return finish_time if finish_time > event.start
         end
         nil
+      rescue StandardError => e
+        # best effort: e.g. intranet events redirect to a login page; never drop the event over it
+        @messages << "Could not read end time from #{event.url}: #{e.message}"
+        nil
       end
 
       # Dates are formatted as 'dd-mm-yyyy' or 'dd-mm-yyyy HH:MM' (local Amsterdam time)
