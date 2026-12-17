@@ -37,6 +37,7 @@ class UuIngestorTest < ActiveSupport::TestCase
     end
 
     assert_equal 54, ingestor.events.count
+    assert ingestor.events.all? { |e| e.start.instance_of?(Time) && e.end.instance_of?(Time) }
     assert ingestor.materials.empty?
     assert_equal 48, ingestor.stats[:events][:added]
     assert_equal 6, ingestor.stats[:events][:updated]
