@@ -591,4 +591,52 @@ class IngestorTest < ActiveSupport::TestCase
     end
   end
 
+  test 'requests approval for newly ingested events and materials' do
+    user = users(:scraper_user)
+    provider = content_providers(:portal_provider)
+    ingestor = Ingestors::Ingestor.new
+    ingestor.instance_variable_set(:@events,
+                                   [OpenStruct.new(url: 'https://example.org/new-event',
+                                                   title: 'New Event',
+                                                   start: '2021-01-31 13:00:00',
+                                                   end: '2021-01-31 14:00:00')])
+    ingestor.instance_variable_set(:@materials,
+                                   [OpenStruct.new(url: 'https://example.org/new-material',
+                                                   title: 'New Material',
+                                                   description: 'A new material')])
+
+    with_settings(feature: { material_under_admin_approval: true, event_under_admin_approval: true }) do
+      ingestor.write(user, provider)
+    end
+
+    assert_equal :requested, Event.find_by!(url: 'https://example.org/new-event').approval_status
+    assert_equal :requested, Material.find_by!(url: 'https://example.org/new-material').approval_status
+  end
+
+  test 'preserves approved status when ingested events and materials are updated' do
+    user = users(:scraper_user)
+    provider = content_providers(:goblet)
+    event = events(:course_event)
+    material = materials(:good_material)
+    event.update_column(:approval_status, Event::APPROVAL_STATUS_CODES[:approved])
+    material.update_column(:approval_status, Material::APPROVAL_STATUS_CODES[:approved])
+
+    ingestor = Ingestors::Ingestor.new
+    ingestor.instance_variable_set(:@events,
+                                   [build_ingested_event(event, extra_attrs: { title: 'Updated Course' })])
+    ingestor.instance_variable_set(:@materials,
+                                   [OpenStruct.new(url: material.url,
+                                                   title: 'Updated Material',
+                                                   description: 'Updated material description')])
+
+    with_settings(feature: { material_under_admin_approval: true, event_under_admin_approval: true }) do
+      ingestor.write(user, provider)
+    end
+
+    assert_equal 'Updated Course', event.reload.title
+    assert_equal :approved, event.approval_status
+    assert_equal 'Updated Material', material.reload.title
+    assert_equal :approved, material.approval_status
+  end
+
 end
