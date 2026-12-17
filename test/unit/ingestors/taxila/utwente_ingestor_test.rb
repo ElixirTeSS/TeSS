@@ -21,6 +21,8 @@ class UtwenteIngestorTest < ActiveSupport::TestCase
 
     ingestor = Ingestors::Taxila::UtwenteIngestor.new
 
+    ingestor.source = source
+
     # check event doesn't
     new_title = 'The Century of Women'
     new_url = 'https://www.utwente.nl/en/about-us/news-events-ceremonies/events/2026/12/1003076/the-century-of-women'
@@ -31,7 +33,7 @@ class UtwenteIngestorTest < ActiveSupport::TestCase
       freeze_time(2019) do
         VCR.use_cassette('ingestors/utwente') do
           ingestor.read(source.url)
-          ingestor.write(@user, @content_provider)
+          ingestor.write(@user)
         end
       end
     end

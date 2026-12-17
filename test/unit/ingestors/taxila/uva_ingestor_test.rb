@@ -21,6 +21,8 @@ class UvaIngestorTest < ActiveSupport::TestCase
 
     ingestor = Ingestors::Taxila::UvaIngestor.new
 
+    ingestor.source = source
+
     # check event doesn't
     new_title = 'Advancing Diamond Open Access at the UvA'
     new_url = 'https://uba.uva.nl/en/event/2026/12/advancing-doa-uva-ub'
@@ -31,7 +33,7 @@ class UvaIngestorTest < ActiveSupport::TestCase
       freeze_time(2016) do
         VCR.use_cassette("ingestors/uva") do
           ingestor.read(source.url)
-          ingestor.write(@user, @content_provider)
+          ingestor.write(@user)
         end
       end
     end
