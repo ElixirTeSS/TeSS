@@ -92,8 +92,8 @@ module Ingestors
             if nid
               ics_url = "https://www.uu.nl/node/#{nid}/ics"
               ical_event = Icalendar::Event.parse(open_url(ics_url, raise: true).set_encoding('utf-8')).first
-              event.start ||= ical_event.dtstart
-              event.end ||= ical_event.dtend
+              event.start ||= ical_event.dtstart&.to_time
+              event.end ||= ical_event.dtend&.to_time
               event.venue ||= ical_event.location
               unless Rails.env.test? and File.exist?('test/vcr_cassettes/ingestors/uu.yml')
                 sleep 1
