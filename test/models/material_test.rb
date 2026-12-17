@@ -768,4 +768,47 @@ class MaterialTest < ActiveSupport::TestCase
     @material.origin_uri = 'ftp://tess-instance.org/materials/123'
     refute @material.valid?
   end
+
+  test 'in_public_spaces scopes selection to materials in a public space, or not in a space' do
+    no_space, unset_visibility_space, public_space, private_space = setup_space_materials
+
+    materials = Material.in_public_spaces
+
+    assert_includes materials, no_space
+    assert_includes materials, unset_visibility_space
+    assert_includes materials, public_space
+    assert_not_includes materials, private_space
+  end
+
+  test 'in_private_spaces scopes selection to materials in a private space' do
+    no_space, unset_visibility_space, public_space, private_space = setup_space_materials
+
+    materials = Material.in_private_spaces
+
+    assert_includes materials, private_space
+    assert_not_includes materials, no_space
+    assert_not_includes materials, unset_visibility_space
+    assert_not_includes materials, public_space
+  end
+
+  private
+
+  def setup_space_materials
+    public_space = spaces(:astro)
+    public_space.update!(is_private: false)
+    private_space = spaces(:other)
+    private_space.update!(is_private: true, groups: [groups(:one)])
+
+    no_space = @material
+    unset_visibility_space = materials(:plant_space_material)
+    in_public_space = materials(:good_material)
+    in_public_space.update_column(:space_id, public_space.id)
+    in_private_space = materials(:biojs)
+    in_private_space.update_column(:space_id, private_space.id)
+
+    assert_nil no_space.space_id
+    assert_nil unset_visibility_space.space.is_private
+
+    [no_space, unset_visibility_space, in_public_space, in_private_space]
+  end
 end
