@@ -26,6 +26,7 @@ module Ingestors
         Ingestors::Taxila::LeidenIngestor,
         Ingestors::Taxila::MaastrichtIngestor,
         Ingestors::Taxila::NwoIngestor,
+        Ingestors::Taxila::OscdIngestor,
         Ingestors::Taxila::OscmIngestor,
         Ingestors::Taxila::SurfIngestor,
         Ingestors::Taxila::UtwenteIngestor,
