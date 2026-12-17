@@ -127,7 +127,7 @@ module TessDevise
 
     test 'should not register user from blocked country' do
       assert_no_difference('User.count') do
-        Locator.instance.stub(:lookup, { 'country' => { 'iso_code' => 'GB' } }) do
+        with_country({ 'iso_code' => 'GB' }) do
           with_settings({ blocked_countries: ['gb'] }) do
             post :create, params: {
               user: {
@@ -147,7 +147,7 @@ module TessDevise
 
     test 'should register user if country not blocked' do
       assert_difference('User.count') do
-        Locator.instance.stub(:lookup, { 'country' => { 'iso_code' => 'FR' } }) do
+        with_country({ 'iso_code' => 'FR' }) do
           with_settings({ blocked_countries: ['gb'] }) do
             post :create, params: {
               user: {
