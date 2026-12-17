@@ -1,0 +1,15 @@
+{
+  "id": 24845815,
+  "doi": "10.5281/zenodo.24845815",
+  "metadata": {
+    "title": "Active Learning: Train the Trainer Session on Didactics (Slides and ICAP Rubric Annex)",
+    "doi": "10.5281/zenodo.24845815",
+    "description": "Training slides and rubric.",
+    "creators": [
+      { "name": "Example Author", "orcid": "0000-0002-1825-0097" }
+    ]
+  },
+  "links": {
+    "self_html": "https://zenodo.org/records/24845815"
+  }
+}

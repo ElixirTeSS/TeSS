@@ -12,32 +12,44 @@ module Ingestors
     end
 
     def read(url)
-      # paged query
-      next_page = url
-
       begin
-        # process each page
-        until next_page.nil?
-          content = open_url(CGI.unescape_html(next_page))
+        uri = URI.parse(CGI.unescape_html(url))
+        single_record = uri.host == 'zenodo.org' && uri.path.match?(%r{\A/(?:api/)?records/\d+/?\z})
 
-          if content
-            # format response
-            results = JSON.parse(content.read)
+        if uri.host == 'zenodo.org' && (community = uri.path.match(%r{\A/communities/([^/]+)/records/?\z}))
+          community_uri = uri.dup
+          community_uri.path = "/api/communities/#{community[1]}"
+          community_uri.query = nil
+          content = open_url(community_uri.to_s)
+          return nil unless content
 
-            # extract materials from results
-            unless results['hits'].nil? and results['hits']['hits'].nil?
-              hits = results['hits']['hits']
-              hits.each do |item|
-                process_material item
-              end
-            end
-          else
-            next_page = nil
+          records_url = JSON.parse(content.read).dig('links', 'records')
+          if records_url.blank?
+            @messages << 'Zenodo community response does not contain a records link'
+            return nil
           end
 
-          # set next page
+          records_uri = URI.parse(records_url)
+          records_uri.query = [records_uri.query, uri.query].compact.join('&') if uri.query
+          next_page = records_uri.to_s
+        else
+          uri.path = "/api#{uri.path.chomp('/')}" if single_record && !uri.path.start_with?('/api/')
+          next_page = uri.to_s
+        end
+
+        until next_page.nil?
+          content = open_url(CGI.unescape_html(next_page))
+          break unless content
+
+          results = JSON.parse(content.read)
+          if single_record
+            process_material results
+            break
+          end
+
+          results['hits']['hits'].each { |item| process_material item }
           old_page = next_page
-          next_page = results['links']['next'] unless results['links'].nil? or results['links']['next'].nil?
+          next_page = results.dig('links', 'next')
           next_page = nil if next_page == old_page
         end
       rescue Exception => e
